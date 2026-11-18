@@ -6,3 +6,9 @@ body {
 aside { 
     background: var(--aside-color);
 }
+
+.nav-links { 
+    list-style: none;
+    padding: 30px;
+    margin: 12px;
+}
