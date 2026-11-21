@@ -6,5 +6,10 @@
     --color-glass: rgba(255, 255, 255, 0.4);
     --gradient-main: linear-gradient(95deg, #62a164, #7494ec);
     --gradient-main-hover: linear-gradient(95deg, #518153, #637ec7);
-    --aside-color: #c41616;
+    --aside-color: #D32F2F;
+    --nav-color: #FFFFFF;
+    --nav-hover: #FFE0E0;
+    --nav-hover-bg: rgba(255, 255, 255, 0.15);
+    --nav-active-bg: rgba(255, 255, 255, 0.25);
+    --main-color: #FFFFFF;
 }

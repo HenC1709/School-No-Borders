@@ -5,10 +5,37 @@ body {
 
 aside { 
     background: var(--aside-color);
+    width: 250px;
 }
 
 .nav-links { 
     list-style: none;
-    padding: 30px;
+    padding: 0;
     margin: 12px;
 }
+
+.nav-links a { 
+    text-decoration: none;
+    color: var(--nav-color);
+    display: flex;
+    gap: 10px;
+    transition: color 0.2s, background 0.2s;
+    padding: 16px 20px;
+}
+
+.nav-links a:hover { 
+    color: var(--nav-hover);
+    background: var(--nav-hover-bg);
+}
+
+.nav-links a.active { 
+    color: var(--nav-hover);
+    background: var(--nav-active-bg);
+}
+
+main { 
+    background: var(--main-color);
+    flex-grow: 1;
+}
+
+

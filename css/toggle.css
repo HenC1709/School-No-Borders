@@ -4,7 +4,7 @@
     position: relative;
     overflow: hidden;
     container-type: inline-size;
-    --toggle-duration: 1.0s;
+    --toggle-duration: 0.8s;
 }
 
 /* Movimiento hacia la izquierda */
@@ -187,7 +187,7 @@
     text-transform: uppercase;
 
     transition:
-        background-color 0.25s ease,
+        background-color 0.20s ease,
         color 0.25s ease;
 }
 
