@@ -8,6 +8,11 @@ aside {
     width: 250px;
 }
 
+aside h2 { 
+    padding: 16px 12px;
+    font-size: 1.31rem;
+}
+
 .nav-links { 
     list-style: none;
     padding: 0;
@@ -36,6 +41,8 @@ aside {
 main { 
     background: var(--main-color);
     flex-grow: 1;
+    padding: 24px;
 }
+
 
 
